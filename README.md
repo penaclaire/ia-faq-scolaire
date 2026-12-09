@@ -1,5 +1,5 @@
 
-# Assistant FAQ Scolaire – Intelligence Artificielle
+# Assistant FAQ Scolaire - Intelligence Artificielle
 
 ## Présentation
 
