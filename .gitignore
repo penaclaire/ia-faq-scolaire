@@ -1,0 +1,23 @@
+
+# Environnement virtuel Python
+.venv/
+venv/
+env/
+
+# Fichiers Python temporaires
+__pycache__/
+*.py[cod]
+
+# Base de données vectorielle
+data/
+*.db
+
+# Configuration locale et secrets
+.env
+.env.*
+!.env.example
+
+# Fichiers système et éditeur
+.vscode/
+.DS_Store
+Thumbs.db
